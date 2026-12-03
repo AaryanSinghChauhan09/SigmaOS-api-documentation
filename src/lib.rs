@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-api-documentation: api documentation component model.
 //!
 //! Real implementation: documentations, events, validation, deterministic storage.
