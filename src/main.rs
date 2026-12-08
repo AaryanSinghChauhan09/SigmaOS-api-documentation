@@ -3,7 +3,7 @@ use std::fs;
 
 fn main() {
     let args: Vec<String> = env::args().collect();
-    if args.len() < 3 {
+    if args.len() < 2 {
         println!("usage: {} <spec.json|yaml> [endpoints|lint|info]", args[0]);
         return;
     }
