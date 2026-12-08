@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-api-documentation — OpenAPI/Swagger spec parser & linter.
 //!
 //! Dependency-free: parses openapi.json / swagger.json into paths,
