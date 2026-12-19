@@ -1,6 +1,6 @@
 ---
 name: sigmaos-api-documentation-maintenance
-description: Maintain SigmaOS-api-documentation (system): API documentation component for SigmaOS
+description: "Maintain SigmaOS-api-documentation (system): API documentation component for SigmaOS"
 ---
 
 # SigmaOS-api-documentation Maintenance & Parity Skill
