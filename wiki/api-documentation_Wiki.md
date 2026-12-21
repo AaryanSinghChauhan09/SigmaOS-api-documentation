@@ -1,6 +1,6 @@
 # SigmaOS-api-documentation Component Wiki
 
-API documentation component for SigmaOS
+OpenAPI/Swagger spec parser & linter
 
 ## Overview
 
