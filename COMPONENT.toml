@@ -3,7 +3,7 @@ name = "SigmaOS-api-documentation"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "API documentation component for SigmaOS"
+description = "OpenAPI/Swagger spec parser & linter"
 upstream = []
 
 [contract]
