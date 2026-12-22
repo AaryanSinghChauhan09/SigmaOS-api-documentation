@@ -6,7 +6,7 @@ OpenAPI/Swagger spec parser & linter
 
 SigmaOS-api-documentation is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `component`
+**Provides:** `sigmaos-api-documentation`
 
 **Depends on:** `SigmaOS-system`
 
