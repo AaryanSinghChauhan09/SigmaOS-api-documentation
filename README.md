@@ -1,6 +1,6 @@
 # SigmaOS-api-documentation
 
-- **Description:** API documentation component for SigmaOS
+- **Description:** OpenAPI/Swagger spec parser & linter
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~493 non-empty LOC
 - **Tests:** `tests/` present

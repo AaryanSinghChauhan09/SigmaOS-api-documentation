@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** API documentation component for SigmaOS
+- **Description:** OpenAPI/Swagger spec parser & linter
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-api-documentation` · Version `0.1.0` · Kind `docs_site` · Category `Documentation`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
